@@ -1,0 +1,72 @@
+{
+  "dataset": "USF official sample_dataset2.0.zip",
+  "images": 141,
+  "classes": 11,
+  "test_images": 22,
+  "models": [
+    {
+      "accuracy_mean": 0.5909090909090909,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 0.5424242424242425,
+      "macro_f1_std": 0.0,
+      "model": "clip",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    },
+    {
+      "accuracy_mean": 0.5909090909090909,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 0.5787878787878789,
+      "macro_f1_std": 0.0,
+      "model": "dinov2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    },
+    {
+      "accuracy_mean": 0.13636363636363635,
+      "accuracy_std": 0.045454545454545456,
+      "macro_f1_mean": 0.11185666185666186,
+      "macro_f1_std": 0.04463415577353548,
+      "model": "resnet50",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    }
+  ],
+  "deployment": [
+    {
+      "format": "ONNX FP32",
+      "size_mb": 86.715443,
+      "macro_f1": 0.5787878787878789,
+      "median_ms_1_thread": 243.6945835
+    },
+    {
+      "format": "Static INT8",
+      "size_mb": 22.400748,
+      "macro_f1": 0.3939393939393939,
+      "median_ms_1_thread": 120.8710005
+    },
+    {
+      "format": "Dynamic INT8",
+      "size_mb": 22.471587,
+      "macro_f1": 0.6181818181818182,
+      "median_ms_1_thread": 109.641521
+    }
+  ],
+  "limitations": [
+    "Official public archive is a sample, not the full 9,309-image dataset.",
+    "Only 22 test images; confidence intervals are wide.",
+    "No object labels; unseen-food evaluation is impossible on this sample."
+  ]
+}

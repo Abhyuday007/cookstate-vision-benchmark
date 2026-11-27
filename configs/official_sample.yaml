@@ -1,0 +1,57 @@
+project:
+  seed: 42
+  states: [whole, peeled, floured, sliced, diced, grated, julienne, juice, creamy, mixed, other]
+
+data:
+  image_root: data/raw/usf_sample/sample_dataset1.2
+  metadata_csv: data/raw/usf_sample/metadata.csv
+  manifest_csv: data/sample_manifest.csv
+  duplicate_hamming_threshold: 6
+  standard_ratios: [0.70, 0.15, 0.15]
+  enabled_splits: [standard]
+  unseen_min_objects: 3
+  unseen_min_fraction: 0.15
+
+models:
+  resnet50:
+    experiment: E1
+    model_name: resnet18
+    regime: finetune
+    pretrained: true
+  dinov2:
+    experiment: E2
+    model_name: vit_small_patch14_dinov2.lvd142m
+    regime: probe
+    pretrained: true
+  clip:
+    experiment: E3
+    model_name: ViT-B-32
+    pretrained_tag: laion2b_s34b_b79k
+    regime: probe
+
+training:
+  image_size: 224
+  batch_size: 8
+  max_epochs: 8
+  early_stopping_patience: 2
+  seeds: [0, 1, 2]
+  learning_rates: [0.0001]
+  weight_decays: [0.0001]
+  probe_c: [0.01, 0.1, 1.0, 10.0]
+
+evaluation:
+  bootstrap_resamples: 1000
+  confidence: 0.95
+
+export:
+  sample_size: 256
+  calibration_size: 70
+  max_logit_difference: 0.001
+  opset: 17
+
+benchmark:
+  warmup_runs: 20
+  timed_runs: 200
+  repeats: 3
+  threads: [1, 0]
+

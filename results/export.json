@@ -1,0 +1,7 @@
+{
+  "equivalence_passed": true,
+  "equivalence_threshold": 0.001,
+  "fp32_size_mb": 86.715443,
+  "int8_size_mb": 22.400748,
+  "pytorch_onnx_max_absolute_logit_difference": 9.655952453613281e-06
+}

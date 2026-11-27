@@ -1,0 +1,44 @@
+{
+  "experiments": [
+    {
+      "accuracy_mean": 0.5909090909090909,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 0.5424242424242425,
+      "macro_f1_std": 0.0,
+      "model": "clip",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    },
+    {
+      "accuracy_mean": 0.5909090909090909,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 0.5787878787878789,
+      "macro_f1_std": 0.0,
+      "model": "dinov2",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    },
+    {
+      "accuracy_mean": 0.13636363636363635,
+      "accuracy_std": 0.045454545454545456,
+      "macro_f1_mean": 0.11185666185666186,
+      "macro_f1_std": 0.04463415577353548,
+      "model": "resnet50",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "split": "standard"
+    }
+  ],
+  "seen_unseen_gaps": []
+}

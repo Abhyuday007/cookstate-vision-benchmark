@@ -1,0 +1,35 @@
+{
+  "batch_size": 1,
+  "intra_op_threads": "all",
+  "measurements": [
+    {
+      "median_ms": 92.8036045,
+      "p95_ms": 142.7927648999998,
+      "throughput_images_per_second": 10.775443533553698
+    },
+    {
+      "median_ms": 82.05102149999999,
+      "p95_ms": 117.78148574999999,
+      "throughput_images_per_second": 12.187538701148286
+    },
+    {
+      "median_ms": 57.6679585,
+      "p95_ms": 78.040675,
+      "throughput_images_per_second": 17.340652001752414
+    }
+  ],
+  "median_ms_range": [
+    57.6679585,
+    92.8036045
+  ],
+  "model": "models/dinov2_int8.onnx",
+  "repeats": 3,
+  "system": {
+    "logical_cpu_count": 8,
+    "platform": "macOS-26.0-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.1"
+  },
+  "timed_runs": 200,
+  "warmup_runs": 20
+}

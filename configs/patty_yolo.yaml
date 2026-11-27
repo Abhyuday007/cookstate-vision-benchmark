@@ -1,0 +1,11 @@
+path: ../data/raw/patty/PattyCookingState.yolov8
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: CookedPatty
+  1: CookedPatty_w-cheese
+  2: Raw_Patty
+  3: SaltPepper
+

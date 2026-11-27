@@ -1,0 +1,37 @@
+{
+  "dataset": "Patty Cooking Stage Identifier",
+  "license": "CC BY 4.0",
+  "train_images": 210,
+  "validation_images": 51,
+  "test_images": 26,
+  "classes": [
+    "CookedPatty",
+    "CookedPatty_w-cheese",
+    "Raw_Patty",
+    "SaltPepper"
+  ],
+  "model": "YOLOv8n",
+  "epochs_requested": 20,
+  "image_size": 416,
+  "seed": 42,
+  "test_metrics": {
+    "metrics/precision(B)": 0.8894046342253809,
+    "metrics/recall(B)": 0.4466522313128967,
+    "metrics/mAP50(B)": 0.5172067201224979,
+    "metrics/mAP50-95(B)": 0.3541627857024426,
+    "fitness": 0.3704671791444481
+  },
+  "speed_ms_per_image": {
+    "preprocess": 1.531509252694937,
+    "inference": 81.38451209435097,
+    "loss": 0.00034845792330228363,
+    "postprocess": 5.9280120409452
+  },
+  "best_checkpoint": "results/patty_yolo/train/weights/best.pt",
+  "onnx_model": "results/patty_yolo/train/weights/best.onnx",
+  "limitations": [
+    "Class distribution is highly imbalanced.",
+    "Images are nearby frames from a small number of videos.",
+    "Random frame splits may overestimate generalization to new kitchens or videos."
+  ]
+}

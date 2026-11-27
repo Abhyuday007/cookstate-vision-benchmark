@@ -1,0 +1,15 @@
+{
+  "dynamic_int8_accuracy": 0.6363636363636364,
+  "dynamic_int8_macro_f1": 0.6181818181818182,
+  "dynamic_int8_size_mb": 22.471587,
+  "dynamic_int8_top1_agreement": 0.9545454545454546,
+  "evaluation_sample_count": 22,
+  "fp32_accuracy": 0.5909090909090909,
+  "fp32_macro_f1": 0.5787878787878789,
+  "int8_accuracy": 0.45454545454545453,
+  "int8_macro_f1": 0.3939393939393939,
+  "selected_model": "dinov2",
+  "selected_seed": 0,
+  "selection_rule": "highest mean S1 validation macro-F1; best seed exported",
+  "top1_agreement": 0.7272727272727273
+}

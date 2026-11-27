@@ -1,0 +1,26 @@
+project:
+  seed: 42
+  states: [whole, peeled, sliced]
+data:
+  image_root: data/raw/images
+  metadata_csv: data/raw/metadata.csv
+  manifest_csv: data/manifest.csv
+  duplicate_hamming_threshold: 6
+  standard_ratios: [0.70, 0.15, 0.15]
+  unseen_min_objects: 3
+  unseen_min_fraction: 0.15
+models:
+  resnet50: {experiment: E1, model_name: resnet18, regime: finetune, pretrained: false}
+training:
+  image_size: 224
+  batch_size: 4
+  max_epochs: 1
+  early_stopping_patience: 1
+  seeds: [0]
+  learning_rates: [0.0001]
+  weight_decays: [0.0001]
+  probe_c: [1.0]
+evaluation: {bootstrap_resamples: 20, confidence: 0.95}
+export: {sample_size: 8, calibration_size: 8, max_logit_difference: 0.001, opset: 17}
+benchmark: {warmup_runs: 2, timed_runs: 5, repeats: 1, threads: [1]}
+

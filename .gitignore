@@ -1,0 +1,26 @@
+data/raw/
+data/features/
+sample_dataset*/
+*.zip
+models/
+*.pt
+*.onnx
+results/patty_yolo/train/weights/*.pt
+results/patty_yolo/train/weights/*.onnx
+results/patty_yolo/demo/
+results/patty_yolo/test/
+results/patty_yolo/train/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+.DS_Store
+*.aux
+*.log
+*.out
+Abhyuday_Purohit_Resume_Posha_ML_CV.*
+reports/posha_resume_project_entry.tex
+PRD CookState Benchmark.pdf
+
